@@ -17,19 +17,6 @@ The final tuned model achieved outstanding results on the unseen test data:
 * **Root Mean Squared Error (RMSE)**: ~53.81
 * **R-squared ($R^2$)**: ~0.91
 
-### How to Run the Project
-1.  **Clone the Repository**:
-    ```bash
-    git clone [https://github.com/your-username/bike-sharing-demand-prediction.git](https://github.com/your-username/bike-sharing-demand-prediction.git)
-    cd bike-sharing-demand-prediction
-    ```
-2.  **Install Dependencies**:
-    ```bash
-    pip install -r requirements.txt
-    ```
-    (Note: You will need to create a `requirements.txt` file by running `pip freeze > requirements.txt` after installing all your libraries like pandas, scikit-learn, and xgboost).
-3.  **Run the Jupyter Notebook**:
-    Open the main project notebook (e.g., `bike_demand_prediction.ipynb`) to follow the analysis, modeling, and evaluation steps.
 
 ### Technologies & Libraries
 * **Python**
@@ -40,4 +27,4 @@ The final tuned model achieved outstanding results on the unseen test data:
 * **Matplotlib & Seaborn**
 
 ### Author
-* [Your Name or GitHub Username]
+* MonarchofCoding
